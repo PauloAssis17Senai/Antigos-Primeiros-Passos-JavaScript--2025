@@ -1,0 +1,64 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let lista = []
+        do{
+        let acao = prompt("você deseja: \n -adicionar (add) \n -retirar (ret) \n -parar (stop)")
+
+        (acao = "add")? 
+        lista.push(prompt("escreva o que você quer colocar na lista")):
+        (acao = "ret")? 
+        lista.l
+
+
+        document.write(lista)}
+        while( acao != "stop")
+
+    </script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Lista</title>
+</head>
+<body>
+    <script>
+        let lista = [];
+
+        do {
+            let acao = prompt("Você deseja: \n -adicionar (add) \n -remover (rem) \n -parar (stop)");
+
+            if (acao === "add") {
+                let item = prompt("Escreva o que você quer adicionar à lista:");
+                lista.push(item);
+                document.write("Item adicionado: " + item + "<br>");
+            } else if (acao === "rem") {
+                let item = prompt("Escreva o que você quer remover da lista:");
+                let index = lista.indexOf(item);
+                if (index !== -1) {
+                    lista.splice(index, 1);
+                    document.write("Item removido: " + item + "<br>");
+                } else {
+                    document.write("Item não encontrado na lista.<br>");
+                }
+            } else if (acao === "stop") {
+                document.write("Operação finalizada.<br>");
+                break;
+            } else {
+                document.write("Ação inválida. Tente novamente.<br>");
+            }
+
+            document.write("Lista atual: " + lista.join(", ") + "<br><br>");
+        } while (true);
+    </script>
+</body>
+</html>

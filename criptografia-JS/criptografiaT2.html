@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let alfabeto = ["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z"]
+        let texto = String(prompt("digite algo: "))
+        for(i = 0; i <= texto.length; i++){
+            for(a = 0; a <= alfabeto.length; a++){
+                if(texto[i] == alfabeto[a]){
+                    document.write(alfabeto[a])
+                } else if(a > 22) {
+                    a -= a
+                }
+            }
+        }
+        
+    </script>
+</body>
+</html>

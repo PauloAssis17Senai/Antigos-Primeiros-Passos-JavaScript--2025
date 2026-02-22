@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let idade = parseInt(prompt("insira sua idade: "))
+
+        // if (idade <= 14){
+        //     document.write("Criança")
+        // } else if(idade > 14 && idade < 18){
+        //     document.write("adolescente")
+        // } else{
+        //     document.write("adulto")
+        // }
+
+        //estrutura de descisão sem "else"
+        if(idade <15){
+            document.write("Criança")
+        }
+        if (idade >=15 && idade < 18){
+            document.write("Adolescente")
+        }
+        if(idade >= 18 && idade < 60){
+            document.write("Adulto")
+        }
+        if(idade > 60){
+            document.write("Idoso")
+        }
+
+    </script>
+</body>
+</html>

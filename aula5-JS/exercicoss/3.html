@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let tab = []
+        let numero = parseInt(prompt("escreva a tabuada que deseja"))
+
+        for (i=1; i<= 10; i++){
+            tab.push(numero*i)
+            document.write(numero, "x", i, "=", (numero*i), "<br>")
+        }
+        document.write(tab.length)
+    </script>
+</body>
+</html>

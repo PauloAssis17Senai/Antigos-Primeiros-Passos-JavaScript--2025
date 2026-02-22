@@ -1,0 +1,45 @@
+/1 – Crie um algoritmo que o usuário entre com
+uma idade e mostre se com essa idade tem
+direito a andar de ônibus gratuitamente ou não.
+Se a idade for de até 5 anos ou mais de 60 anos,
+tem direito a gratuidade. (Use o operador ou)
+
+/2 – Crie um algoritmo que o usuário entre com
+uma idade e mostre se com essa idade tem
+direito a andar de ônibus gratuitamente ou não.
+Se a idade for de até 5 anos ou mais de 60 anos,
+tem direito a gratuidade. (Use o operador e)
+
+/3 – Crie um algoritmo que o usuário entre com
+uma idade e mostre se com essa idade tem
+direito a andar de ônibus gratuitamente ou não.
+Se a idade for de até 5 anos ou mais de 60 anos,
+tem direito a gratuidade. (Use o operador não)
+
+4 – Crie um algoritmo que leia dois valores (x e
+y) representando um intervalo. Em seguida, leia
+um novo valor (z) e verifique se z pertence ao
+intervalo [x, y]
+
+5 – Crie um algoritmo que receba os valores dos 3
+lados de um triângulo (a, b e c) e verifique se
+mesmo é equilátero, isósceles ou escaleno.
+
+6 - Crie um algoritmo que, dada uma temperatura
+em graus célsius, exiba uma mensagem
+informando o tipo do clima, de acordo com as
+seguintes condições: se a temperatura estiver até
+18 graus, o clima é frio; se a temperatura estiver
+entre 19 e 23 graus, o clima é agradável; se a
+temperatura estiver entre 24 e 35 graus, o clima é
+quente; se a temperatura estiver acima de 35
+graus, o clima é muito quente.
+
+7 - Construa um algoritmo que leia do usuário o
+salário e exiba uma mensagem de acordo com as
+seguintes condições: se o salário for até R$ 645,
+escreva a mensagem “Até 1 salário mínimo; se o
+salário for acima de R$ 645 e até R$ 1935,
+escreva a mensagem “Até 3 salários mínimos”;
+se for acima de R$ 1935 e abaixo de R$ 3225,
+escreva a mensagem “Até 5 salários mínimos”;

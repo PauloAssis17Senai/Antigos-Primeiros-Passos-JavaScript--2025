@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num1 = parseFloat(prompt("digite o primeiro numero"))
+        let num2 = parseFloat(prompt("digte o segundo numero"))
+
+        function comparação (num1,num2){
+            if (num1 > num2){
+                return "o 1º é maior"
+            }else if (num2 > num1){
+                return "o 2º é maior"
+            }else {
+                let mensagem = "os numeros são iguais"
+                return mensagem
+            }
+        }
+        document.write(comparação(num1, num2))
+
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let nome = prompt("escreva seu nome: ")
+        let idade = parseInt(prompt("escreva sua idade: "))
+
+        if(idade > 17){
+            document.write("<h3>Nome: </h3>" + nome)
+            document.write("<p>voto obrigatório.</p>")
+        }else if(idade >= 16 && idade <18){
+            document.write("<h3>Nome</h3>" + nome)
+            document.write("voto opcional.")
+        }else {
+            document.write("<h3>Nome</h3>" + nome)
+            document.write("proibido votar.")
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let faixaId = parseInt(prompt("informe a sua idade\n\nEscolha em qual faixa de idade você se encontra.\n\nDigite 1: 0-15 anos\nDigite 2: 16-17 anos\nDigite 3: +18"))
+
+        switch (faixaId){
+            case 1: 
+            document.write("proibido votar")
+            break
+            case 2:
+            document.write("Voto opcional")
+            break
+            case 3: 
+            document.write("Voto obrigatório")
+            break
+            default: 
+            document.write("opção invalida")
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a = parseFloat(prompt("insira o valor do lado a: "))
+        let b = parseFloat(prompt("insira o valor do lado b: "))
+        let c = parseFloat(prompt("insira o valor do lado c: "))
+
+        if(a == b && a == c){
+            document.write("Seu triangulo é equilátero")
+        }else if (a == b || a == c|| b == c){
+            document.write("Seu triangulo é isósceles")
+        }else{
+            document.write("Seu triangulo é escaleno")
+        }
+    </script>
+</body>
+</html>

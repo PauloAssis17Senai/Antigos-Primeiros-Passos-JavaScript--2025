@@ -1,0 +1,14 @@
+1 - Escreva uma função que mostre na tela a mensagem
+“Seja bem vindo ao nosso Website!”
+
+2 - Escreva uma função que retorne o cubo de um número
+que o usuário quiser em um pop-up alert.
+3 - Escreva uma função que retorne a área de um triângulo na
+tela da página, a partir dos valores de base e altura
+fornecidos pelo usuário.
+4 - Escreva uma função que permita contar o número de
+caracter contidas em uma string fornecida pelo usuário. Por
+exemplo, o usuário informa a string “Hoje fez sol”, e a função
+retorna o número 12 (há 12 caracteres nessa frase). Obs.: O
+espaço em branco é considerado um caracter invisível pelo
+JavaScript e toda string é considerada um vetor(array).

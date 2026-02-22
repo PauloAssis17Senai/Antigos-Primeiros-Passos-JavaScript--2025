@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Valor do desconto: R$X. Valor final: R$Y
+        let comp = parseFloat(prompt("insira o valor da compra"))
+
+        if (comp < 50){
+            document.write("sem desconto")
+        }else if (comp >50 && comp < 100){
+            let Vdes = comp /20
+            let Vfin = comp - Vdes
+            document.write("valor do desconto: R$", Vdes.toFixed(2), "valor final: R$",Vfin.toFixed(2) )
+        }else if (comp > 99.9 && comp <200){
+            let Vdes = comp /10
+            let Vfin = comp - Vdes
+            document.write("valor do desconto: R$", Vdes.toFixed(2), "valor final: R$",Vfin.toFixed(2) )
+        }else {
+           let Vdes = (comp/ 10)+(comp/ 20) 
+           let Vfin = comp - Vdes
+           document.write("valor do desconto: R$", Vdes.toFixed(2), "valor final: R$",Vfin.toFixed(2) )
+        }
+    </script>
+</body>
+</html>

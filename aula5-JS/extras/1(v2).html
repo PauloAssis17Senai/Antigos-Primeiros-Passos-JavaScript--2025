@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Criar vetor vazio
+        let listaDeTarefas = []
+
+        // Solicitar tarefas ao usuário
+        let continuar = true
+        while(continuar){
+            let tarefa = prompt("Insira sua tarefa")
+            if(tarefa == null || tarefa == ""){
+                continuar = false
+            } else {
+                listaDeTarefas.push(tarefa)
+            }
+        }
+        document.write(listaDeTarefas + "<br><br>")
+
+        // Removendo as tarefas: da primeira para a última
+        while(listaDeTarefas.length > 0){
+            listaDeTarefas.shift()
+            document.write(listaDeTarefas + "<br>")
+        }
+
+        if(listaDeTarefas.length == 0){
+            document.write("Parabéns! Você cumpriu todas as tarefas")
+        } else {
+            document.write(listaDeTarefas)
+        }
+    </script>
+</body>
+</html>

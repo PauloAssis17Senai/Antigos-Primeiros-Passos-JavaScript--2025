@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    // è um programa que só vai parar ou sair
+    // quando o usuário digitar 0
+
+    let chances = 3
+    do {
+      let senha = parseInt(prompt("Digite sua senha..."))
+
+      if (senha === 123) {
+        alert("Senha correta. usuário encontrado")
+        chances = 0
+        // break
+      }
+      if (chances == 3){
+        alert("Senha incorreta. Você tem mais 2 chances")
+      }
+      if (chances == 2){
+        alert("Senha incorreta. Você tem mais 1 chance")
+      }
+      if (chances == 1){
+        alert("Conta bloqueada.")
+      }
+      chances--
+    } while (chances >= 1)   // O loop vai parar
+  </script>

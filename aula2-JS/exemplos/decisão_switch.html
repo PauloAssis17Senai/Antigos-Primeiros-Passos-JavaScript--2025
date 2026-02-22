@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let opcaoPag = prompt("Escolha a forma de pagamento:\n\n1 - Débito\n2 - Crédito\n3 - Pix")
+
+        switch(opcaoPag){
+            case "1":
+                document.write("Debito.Aplicar desconto.")
+                break
+            case "2":
+                document.write("Crédito. Compra sem desconto.")
+                break
+            case "3":
+                document.write("Pix. Aplicar desconto.")
+                break
+            default:
+                document.write("Opção invalida")
+            
+        }
+
+    </script>
+</body>
+</html>

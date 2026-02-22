@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let vetorI = []
+        for (let i=1; i<=5; i++){
+            let numero = Number (prompt("digite o "+i+"º número"))
+            vetorI.push(numero)
+        }
+        
+        function maiorNumero (vetor){
+            let maiorNum = vetor[0]
+            let iguaisNum = true
+            for (let j=1;j<vetor.length;j++){
+                if(vetor[j]> maiorNum){
+                    maiorNum = vetor[j]
+                    iguaisNum = false
+                }else if(vetor[j] != maiorNum){
+                    iguaisNum = false
+                }
+            }
+
+                if(iguaisNum){
+                    return("Todos os numeros são iguais")
+                }else{
+                    return("O maior numero é:"+ maiorNum)
+            
+            }
+        }
+        alert(maiorNumero(vetorI))
+    </script>
+</body>
+</html>

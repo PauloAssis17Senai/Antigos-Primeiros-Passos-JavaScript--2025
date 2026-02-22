@@ -1,0 +1,13 @@
+1 – Crie uma lista de tarefas (um array) e implemente um
+sistema onde você pode adicionar uma tarefa usando
+push e remover a tarefa mais antiga usando shift.
+
+2 – Crie uma lista de compras (um array) e permita que
+o usuário adicione itens no início da lista usando unshift.
+Em seguida, ordene a lista em ordem alfabética usando
+sort.
+
+3 – Crie uma lista de convidados para um evento (um
+array) e adicione novos convidados no início da lista
+usando unshift. Use pop para remover convidados
+conforme eles chegam ao evento.

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num1 = parseFloat(prompt("escreva o primeiro numero"))
+        let oper = prompt("escreva o operador (ex: +, -, /, *)")
+        let num2 = parseFloat(prompt("escreva o segundo numero"))
+        let resu;
+        switch (oper){
+            case "+": 
+            resu = (num1 + num2)
+            break
+            case "-": 
+            resu = (num1 - num2)
+            break 
+            case"/": 
+            resu = (num1 / num2)
+            break 
+            case"*": 
+            resu = (num1 * num2)
+            break
+            default: 
+            document.write("defina uma variavel valida bobão")
+            
+        }
+        if(oper != defaut){
+        document.write("resultado: ", resu)
+        }
+    </script>
+</body>
+</html>

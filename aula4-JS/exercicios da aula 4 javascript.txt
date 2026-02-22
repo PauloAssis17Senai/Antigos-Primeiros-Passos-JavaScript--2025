@@ -1,0 +1,17 @@
+Exercicios de laço de repetição:
+
+1 - Imprima todos os números pares dentro de um intervalo de 1 a 20.
+
+2 - Calcule a soma de todos os números ímpares de 1 a 50.
+
+3 - Encontre e imprima todos os números entre 1 e 30 que são múltiplos de 3 e também múltiplos de 5.
+
+4 – Crie um programa que ao inserir um número inteiro, calcule a sua raiz quadra e o seu cubo, especificando cada um deles em um alerta.
+
+5 - Defina um nome de usuário e senha corretos. Permita que o usuário tenha no máximo 3 tentativas para inserir o nome de usuário e a senha corretos.
+Se acertar, mostre uma mensagem de sucesso. Se errar todas as tentativas, mostre uma mensagem de erro.
+
+6 - Simule um cadastro de usuário. Peça ao usuário para inserir um nome de usuário.
+ Verifique se o nome de usuário já existe (use uma variável para armazenar um nome de usuário existente).
+ Se o nome de usuário já existir, peça para o usuário inserir um nome diferente. Dê no máximo 3 tentativas.
+ Se o usuário não conseguir inserir um nome de usuário único após 3 tentativas, mostre uma mensagem de erro.

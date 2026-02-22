@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let alunos = new Array("joão","Pedro","Caio","Ana")
+        //indice                 0       1       2     3
+        let notas = [10,5, 8, 10]
+        //           0  1  2  3
+        // document.write(alunos)
+        // document.write(notas)
+
+        //acessando os itens ou elementos do vetor (array ou [])
+        // alert(alunos[2] + " = " +notas[2])
+
+        //alterando um item do vetor pelo seu indice
+        // notas[2] = 6
+        // alert(notas[2])
+
+        //exibindo o tamnho do vetor
+        //alert(alunos.length)
+
+        //método push - adiciona item no final do vetor
+        // alunos.push("Luana")
+        // alert(alunos)
+
+        //metodo sort - organiza em ordem alfabética
+        // alunos.sort();
+        // alert(alunos)
+
+        //método delete - esclui um elemento mas não o seu indice
+
+        // delete alunos[1];
+        // alert(alunos.length)
+
+        //método splice - exclui o item e seu indice  (2,1)=(indice,quantidades de itens excluidos a partir do indice)
+        // alunos.splice(2,1)
+        // alert(alunos)
+
+        //método pop - exclui o ultimo item do vetor
+        // alunos.pop()
+        // alert(alunos)
+
+        //método shift - exclui o primeiro item do vetor
+        // alunos.shift()
+        // alert(alunos)
+
+        //metodo unshift - adiciona um item na primeira posição do vetor
+        // alunos.unshift("lucas")
+        // alert(alunos)
+
+        //loop para exibir os itens do vetor
+        for(let i=0; i< alunos.length; i++){
+            document.write(alunos[i],"<br>")
+        }
+    </script>
+</body>
+</html>

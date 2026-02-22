@@ -1,0 +1,35 @@
+_1 - Crie um algoritmo que leia um número e alerte 
+quando o mesmo for maior do que 100.
+_2 – Faça um algoritmo que converta metro em Km.
+_3 – Faça um algoritmo que converte grau Celsius 
+para Fahrenheit. Fórmula: F = C x 1,8 + 32
+_4 – Faça um algoritmo que converte grau Celsius 
+para Fahrenheit. Caso a temperatura em 
+Fahrenheit seja maior ou igual 90°, apareça um 
+alerta que a temperatura está acima da máxima 
+permitida, caso contrário, temperatura dentro do 
+normal. Fórmula: F = C x 1,8 + 32
+5 – Crie um algoritmo que escreva o seu nome 
+inteiro separado, um nome em cada linha.
+6 – Crie um algoritmo que leia um número inteiro 
+e mostre o seu sucessor e o antecessor.
+
+
+7 – Crie um algoritmo que leia a idade de uma 
+pessoa e calcule quantos dias ela viveu
+8 – Escreva um algoritmo que lê dois números e 
+mostre o resto da divisão entre eles.
+9 – Escreva um algoritmo que lê o salário de um 
+funcionário, calcule o aumento de 9%. Mostre o 
+salário total após o reajuste.
+10 – Crie um algoritmo que lê um valor real em 
+dólar e converta o valor para reais. Considere 
+que a cotação é US$ 1 equivale a R$ 5,21.
+11 – Crie um algoritmo que leia as variáveis 
+inteira x e y e troque o valor destas variáveis. 
+Isto é, x deve ficar com o valor de y e y com o 
+valor de x. Mostre os valores depois da troca.
+12 - Crie um algoritmo que leia dois valores (x e 
+y) e informe se eles são iguais
+13 - Crie um algoritmo que leia dois valores (x e 
+y) e informe qual o maior valor.

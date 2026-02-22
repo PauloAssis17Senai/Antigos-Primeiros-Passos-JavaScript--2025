@@ -1,0 +1,16 @@
+1 - Criar uma função que calcula a soma de todos os números em um vetor.
+ O usuário deverá inserir 5 números no vetor.
+
+2 - Criar uma função que encontra e retorna o maior número presente em um vetor.
+ O usuários deverá inserir 5 números no vetor. Caso todos os números sejam iguais,
+  apresentar uma mensagem dizendo que os números são todos iguais.
+
+3 - Criar uma função que recebe um vetor de números
+ e retorna um novo vetor contendo apenas os números pares do vetor original.
+  Crie um vetor manualmente com 6 valores, contendo valores pares e ímpares.
+
+4 - Criar uma função que recebe um vetor de letras (ex.: a, b, c, d)
+ e retorna um novo vetor com os elementos na ordem inversa (ex.: d, c, b, a).
+
+5 - Criar uma função que conta quantas vezes um determinado elemento aparece em um vetor.
+ Use o seguinte vetor: numeros = [2, 4, 5, 6, 8, 7, 6, 4, 3, 2, 1, 4, 3, 2, 3].

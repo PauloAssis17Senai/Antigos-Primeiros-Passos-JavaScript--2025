@@ -1,0 +1,20 @@
+1 – Crie um array vazio e através de um laço de
+repetição, insira números ao array. Após exiba o array.
+
+2 – Crie um algoritmo que que caso a nota seja igual ou
+maior que 6, apareça aprovado, caso contrário,
+reprovado. Utilize a forma do operador ternário para
+isso.
+
+3 – Crie um array vazio e preencha-o com a tabuada do 9
+e depois exiba o array e o tamanho do array.
+
+4 – Crie um array com os nomes: Carlos, Willian, Pedro,
+Thiago, Amanda e Rodrigo. Coloque em ordem alfabética
+e exiba o array, após adicione a Bianca e reordene o
+array alfabeticamente.
+
+5 – Crie um vetor com os seguintes números inteiros: 5,
+8, 20 e 10 e some os números do vetor utilizando um
+laço de repetição. Após, exiba a soma dos números do
+array.

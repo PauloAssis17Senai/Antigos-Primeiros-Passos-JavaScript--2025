@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numeros = [2, 4, 5, 6, 8, 7, 6, 4, 3, 2, 1, 4, 3, 2, 3]
+        let escolido = Number(prompt("Escolha o numero"))
+
+        function repetiçãoVetor (numEscolido, vetor){
+            let contador = 0
+            for(let i=0; i <vetor.length; i++){
+                if (vetor[i]==numEscolido){
+                    contador++
+                }
+            }
+            return contador
+        }
+        alert(repetiçãoVetor(escolido, numeros))
+
+    </script>
+</body>
+</html>
