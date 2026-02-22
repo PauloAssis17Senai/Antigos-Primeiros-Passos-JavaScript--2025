@@ -45,6 +45,10 @@ com foco em aprendizado prático de lógica programação em javascript (utilize
 Esse foi um desafio passado pelo professor, infelizmente ninguem conseguiu completar, 
 mas pretendo completar e postar em breve.
 
+## Tecnologias Utilizadas
+- javascript
+- html -> só para facilitar a vizualização
+
 ## Observação
 Os códigos refletem meu nível de conhecimento no momento em que foram desenvolvidos (início 2025)
 e fazem parte de atividades educacionais.
